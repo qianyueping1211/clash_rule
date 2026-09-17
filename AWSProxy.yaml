@@ -1,15 +1,17 @@
 # NAME: AWSProxy
 # DESCRIPTION: AWS office-related domains routed through the UAE proxy.
 # UPDATED: 2026-09-17
-# DOMAIN: 3
-# DOMAIN-SUFFIX: 5
-# TOTAL: 8
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 6
+# TOTAL: 10
 payload:
   - DOMAIN,215520152552.signin.aws.amazon.com
   - DOMAIN,aws.amazon.com
+  - DOMAIN,console.aws.amazon.com
   - DOMAIN-SUFFIX,aws.amazon.com
   - DOMAIN,monitoring.iam.signin.aws
   - DOMAIN-SUFFIX,signin.aws
   - DOMAIN-SUFFIX,console.aws
+  - DOMAIN-SUFFIX,api.aws
   - DOMAIN-SUFFIX,aws.a2z.com
   - DOMAIN-SUFFIX,awsstatic.com
