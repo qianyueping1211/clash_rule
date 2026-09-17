@@ -2,8 +2,8 @@
 # DESCRIPTION: AWS office-related domains routed through the UAE proxy.
 # UPDATED: 2026-09-17
 # DOMAIN: 4
-# DOMAIN-SUFFIX: 6
-# TOTAL: 10
+# DOMAIN-SUFFIX: 7
+# TOTAL: 11
 payload:
   - DOMAIN,215520152552.signin.aws.amazon.com
   - DOMAIN,aws.amazon.com
@@ -15,3 +15,4 @@ payload:
   - DOMAIN-SUFFIX,api.aws
   - DOMAIN-SUFFIX,aws.a2z.com
   - DOMAIN-SUFFIX,awsstatic.com
+  - DOMAIN-SUFFIX,amazonaws.com
